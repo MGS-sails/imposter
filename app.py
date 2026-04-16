@@ -147,7 +147,25 @@ def build_app(config: Dict[str, Any]) -> Flask:
             for s in stubs
         ]
         return jsonify({"stubs": payload, "count": len(payload)})
-
+#This is a small helper endpoint to introspect loaded stubs
+#It returns a JSON object with the following fields:
+# - stubs: a list of objects with the following fields:
+#   - methods: a list of strings with the HTTP methods supported by the stub
+#   - path: the path of the stub
+#   - status: the status code of the stub
+# - count: the number of stubs loaded
+#
+# Example:
+# {
+#   "stubs": [
+#     {
+#       "methods": ["GET", "POST"],
+#       "path": "/hello",
+#       "status": 200
+#     }
+#   ],
+#   "count": 1
+# }
     return app
 
 
