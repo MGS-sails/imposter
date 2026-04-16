@@ -20,6 +20,13 @@
       "status": 200,
       "body": "This was delayed",
       "delay_ms": 750
+    },
+    {
+      "methods": ["GET"],
+      "path": "/fast",
+      "status": 200,
+      "body": "This was sent",
+      "delay_ms": 750
     }
   ],
   "default": {
