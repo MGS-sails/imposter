@@ -1,0 +1,30 @@
+{
+  "stubs": [
+    {
+      "methods": ["GET"],
+      "path": "/hello",
+      "status": 200,
+      "headers": {"Content-Type": "text/plain"},
+      "body": "Hello from Imposter!"
+    },
+    {
+      "methods": ["POST"],
+      "path": "/echo",
+      "status": 201,
+      "headers": {"Content-Type": "application/json"},
+      "body": {"ok": true}
+    },
+    {
+      "methods": ["GET"],
+      "path": "/slow",
+      "status": 200,
+      "body": "This was delayed",
+      "delay_ms": 750
+    }
+  ],
+  "default": {
+    "status": 404,
+    "headers": {"Content-Type": "application/json"},
+    "body": {"message": "Route not stubbed"}
+  }
+}
