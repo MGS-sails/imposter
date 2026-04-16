@@ -5,7 +5,7 @@
       "path": "/hello",
       "status": 200,
       "headers": {"Content-Type": "text/plain"},
-      "body": "Hello from Imposter!"
+      "body": "Hello from Imposter!!!"
     },
     {
       "methods": ["POST"],
