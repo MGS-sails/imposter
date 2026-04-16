@@ -147,6 +147,11 @@ def build_app(config: Dict[str, Any]) -> Flask:
             for s in stubs
         ]
         return jsonify({"stubs": payload, "count": len(payload)})
+    ## Daniel edited this part
+    @app.route("/__imposter__/happyface", methods=["GET"])
+    def happy_face():
+        # Happy face endpoint
+        return jsonify({"message": "Hello! 😊", "face": ":)"})
 
     return app
 
